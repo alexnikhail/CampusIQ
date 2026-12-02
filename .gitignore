@@ -1,0 +1,7 @@
+node_modules/
+campusiq.db
+campusiq.db-shm
+campusiq.db-wal
+.env
+uploads/*
+!uploads/.gitkeep
